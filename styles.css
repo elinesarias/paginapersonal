@@ -1,0 +1,96 @@
+body {
+  margin: 20%;
+  margin-top: 0%;
+  margin-bottom: 0%;
+    background-image: url('imagen_fondo.jpg');
+    background-size: cover;
+    background-attachment: fixed;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-color: rgba(255, 255, 255);
+}
+
+h1 {
+background-color: rgba(255, 255, 255, 0.8);
+ text-align: center;
+  margin: auto;
+  border-radius: 10px;
+  padding: 10px;
+  margin: 20px 0px;
+}
+
+
+nav a {
+  display: inline-block;
+  font-size: 25px;
+  padding: 15px 10px;
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+nav {
+  text-align: center;
+  margin: auto;
+  border: 10px;
+  background-color: rgba(255, 255, 255, 0.8);
+  border-radius: 10px;
+  
+}
+
+a:hover {
+  background-color: rgba(255, 255, 255,);
+  color: #172d90;
+}
+
+
+#duarte {
+display: flex;
+align-items: center;
+gap: 30px;
+background-color: rgba(255, 255, 255, 0.8);
+padding: 10px 40px;
+margin: 20px 0px;
+border-radius: 20px;
+text-align: justify;
+}
+
+
+img {
+width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+}
+
+
+#mella {
+display: flex;
+align-items: center;
+gap: 30px;
+background-color: rgba(255, 255, 255, 0.8);
+padding: 10px 40px;
+margin: 20px 0px;
+border-radius: 20px;
+text-align: justify;
+}
+
+#sanchez {
+display: flex;
+align-items: center;
+gap: 30px;
+background-color: rgba(255, 255, 255, 0.8);
+padding: 10px 40px;
+margin: 20px 0px;
+border-radius: 20px;
+text-align: justify;
+}
+
+footer {
+background-color: rgba(255, 255, 255, 0.8);
+ text-align: center;
+  margin: auto;
+  border-radius: 10px;
+  font-size: 20px;
+  padding: 10px;
+  margin-bottom: 10px;
+}
